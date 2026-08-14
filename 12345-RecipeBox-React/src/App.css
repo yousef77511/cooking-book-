@@ -1,0 +1,18 @@
+/* Global app styles – minimal, most styles live in component CSS */
+
+.not-found-inline {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: #64748b;
+}
+
+.not-found-inline button {
+  margin-top: 1rem;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
